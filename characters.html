@@ -24,8 +24,80 @@
         <a class="text-sm font-bold text-pink-500 hover:underline" href="main.html">← На главную</a>
         <h1 class="mt-6 text-3xl font-black sm:text-4xl">Персонажи</h1>
         <p class="mt-4 leading-relaxed text-gray-600 dark:text-gray-300">
-            Здесь будут материалы о Люсии, Джейсоне и других героях GTA VI.
+            Познакомься с главными героями GTA VI: Люсией и Джейсоном.
         </p>
+        <nav class="mt-6 flex flex-wrap gap-3" aria-label="Навигация по персонажам">
+            <a class="rounded-full bg-pink-500 px-4 py-2 text-sm font-bold text-white transition hover:bg-pink-600" href="#lucia">Люсия</a>
+            <a class="rounded-full border border-pink-500 px-4 py-2 text-sm font-bold text-pink-500 transition hover:bg-pink-500 hover:text-white" href="#jason">Джейсон</a>
+        </nav>
+
+        <section class="mt-10 grid gap-6 md:grid-cols-2">
+            <article id="lucia" class="scroll-mt-28 overflow-hidden rounded-2xl bg-gray-100 shadow-lg dark:bg-gray-800">
+                <img class="h-72 w-full object-cover object-top" src="img/lucia-portrait.avif" alt="Портрет Люсии">
+                <div class="p-6">
+                    <p class="text-sm font-bold uppercase tracking-wider text-pink-500">Главная героиня</p>
+                    <h2 class="mt-2 text-3xl font-black">Люсия</h2>
+                    <p class="mt-3 leading-relaxed text-gray-600 dark:text-gray-300">
+                        Решительная и опытная героиня. Люсия выросла в суровых обстоятельствах и привыкла рассчитывать на себя.
+                    </p>
+                    <div class="mt-5 grid grid-cols-2 gap-3">
+                        <div class="rounded-lg bg-white p-3 dark:bg-gray-900">
+                            <p class="text-xs text-gray-500 dark:text-gray-400">Происхождение</p>
+                            <p class="mt-1 font-bold">Леонида</p>
+                        </div>
+                        <div class="rounded-lg bg-white p-3 dark:bg-gray-900">
+                            <p class="text-xs text-gray-500 dark:text-gray-400">Роль</p>
+                            <p class="mt-1 font-bold">Героиня</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article id="jason" class="scroll-mt-28 overflow-hidden rounded-2xl bg-gray-100 shadow-lg dark:bg-gray-800">
+                <img class="h-72 w-full object-cover object-top" src="img/jason-portrait.avif" alt="Портрет Джейсона">
+                <div class="p-6">
+                    <p class="text-sm font-bold uppercase tracking-wider text-sky-500">Главный герой</p>
+                    <h2 class="mt-2 text-3xl font-black">Джейсон</h2>
+                    <p class="mt-3 leading-relaxed text-gray-600 dark:text-gray-300">
+                        Джейсон прошёл через трудные решения и оказался рядом с Люсией в опасной истории о деньгах и доверии.
+                    </p>
+                    <div class="mt-5 grid grid-cols-2 gap-3">
+                        <div class="rounded-lg bg-white p-3 dark:bg-gray-900">
+                            <p class="text-xs text-gray-500 dark:text-gray-400">Происхождение</p>
+                            <p class="mt-1 font-bold">Леонида</p>
+                        </div>
+                        <div class="rounded-lg bg-white p-3 dark:bg-gray-900">
+                            <p class="text-xs text-gray-500 dark:text-gray-400">Роль</p>
+                            <p class="mt-1 font-bold">Напарник</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="mt-10 overflow-hidden rounded-2xl border border-gray-200 dark:border-gray-700">
+            <img class="h-64 w-full object-cover sm:h-80" src="img/jason-lucia.jpg" alt="Люсия и Джейсон вместе">
+            <div class="p-6">
+                <p class="text-sm font-bold uppercase tracking-wider text-pink-500">История напарников</p>
+                <h2 class="mt-2 text-2xl font-bold">Двое в самом центре событий</h2>
+                <p class="mt-3 leading-relaxed text-gray-600 dark:text-gray-300">
+                    Люсия и Джейсон вместе оказываются втянуты в преступный мир Вайс-Сити. Их союз строится на риске, общих целях и необходимости доверять друг другу.
+                </p>
+                <div class="mt-5 grid gap-3 sm:grid-cols-2">
+                    <div class="rounded-lg bg-gray-100 p-4 dark:bg-gray-800">
+                        <p class="text-xs font-bold uppercase text-pink-500">Два героя</p>
+                        <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Игрок может управлять Джейсоном и Люсией.</p>
+                    </div>
+                    <div class="rounded-lg bg-gray-100 p-4 dark:bg-gray-800">
+                        <p class="text-xs font-bold uppercase text-sky-500">Личная история</p>
+                        <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">После неудачного дела герои оказываются перед общим кризисом.</p>
+                    </div>
+                </div>
+                <a class="mt-5 inline-block rounded-lg bg-pink-500 px-5 py-3 text-sm font-bold text-white transition duration-300 hover:bg-pink-600" href="game-world.html">
+                    Узнать об игровом мире
+                </a>
+            </div>
+        </section>
     </main>
 </body>
 </html>
