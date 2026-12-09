@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Локации GTA VI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-white text-gray-900 dark:bg-gray-900 dark:text-white">
+    <header class="sticky top-0 z-20 bg-white shadow-md dark:bg-gray-900">
+        <nav class="mx-auto flex max-w-3xl items-center justify-between px-6 py-4">
+            <a class="font-bold text-pink-500" href="main.html#home">VICE CITY</a>
+            <div class="relative">
+                <input id="menu-toggle" type="checkbox" class="peer sr-only">
+                <label for="menu-toggle" class="cursor-pointer rounded-lg bg-pink-500 px-4 py-2 text-xl font-bold text-white transition duration-300 hover:scale-105 peer-focus-visible:ring-2 peer-focus-visible:ring-pink-300">☰</label>
+                <div class="invisible absolute right-0 top-full z-10 mt-2 max-h-0 w-56 overflow-hidden rounded-lg bg-white opacity-0 shadow-xl transition-all duration-300 ease-in-out peer-checked:visible peer-checked:max-h-64 peer-checked:opacity-100 dark:bg-gray-800">
+                    <a class="block px-3 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-700" href="main.html">Главная</a>
+                    <a class="block px-3 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-700" href="game-world.html">Игровой мир</a>
+                    <a class="block px-3 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-700" href="characters.html">Персонажи</a>
+                    <a class="block px-3 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-700" href="locations.html">Локации</a>
+                    <a class="block px-3 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-700" href="trivia.html">Интересное</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="mx-auto max-w-3xl px-6 py-16">
+        <a class="text-sm font-bold text-pink-500 hover:underline" href="main.html">← На главную</a>
+        <p class="mt-6 text-sm font-bold uppercase tracking-wider text-pink-500">География Леониды</p>
+        <h1 class="mt-2 text-4xl/relaxed font-black sm:text-5xl/relaxed">Локации</h1>
+        <p class="mt-4 max-w-2xl text-lg leading-relaxed text-gray-600 dark:text-gray-300">
+            Государство Леонида объединяет мегаполис, побережье, болота, сельские районы и природные зоны.
+            Ниже собраны места, которые формируют отдельные стороны открытого мира GTA VI.
+        </p>
+
+        <section class="mt-10 overflow-hidden rounded-3xl bg-gray-900 text-white">
+            <img class="h-72 w-full object-cover sm:h-96" src="img/vice-city-skyline.jpg" alt="Панорама Вайс-Сити">
+            <div class="p-6 sm:p-8">
+                <p class="text-sm font-bold uppercase tracking-wider text-pink-300">Главный город</p>
+                <h2 class="mt-2 text-3xl font-black">Вайс-Сити</h2>
+                <p class="mt-4 leading-relaxed text-gray-300">
+                    Вайс-Сити — центр истории и главная городская локация штата. Город вобрал вдохновение от Майами:
+                    здесь сочетаются тропический климат, туризм, роскошные районы, портовые территории,
+                    небоскрёбы и жилые кварталы. Большой контраст создаёт окружающая атмосфера:
+                    возле дорогих набережных работают мотели, магазины и криминальные точки,
+                    а узкие улицы ведут к району с совсем другим ритмом жизни.
+                </p>
+                <p class="mt-4 leading-relaxed text-gray-300">
+                    Для персонажей Вайс-Сити важен не только как место назначения. Это центр работы,
+                    развлечений, встреч и опасных операций. Официальные материалы описывают город как
+                    часть криминального заговорa, который выходит далеко за пределы одной улицы или района.
+                </p>
+            </div>
+        </section>
+
+        <section class="mt-12">
+            <h2 class="text-3xl font-black">Региональные зоны</h2>
+            <div class="mt-6 grid gap-5 md:grid-cols-2">
+                <article class="overflow-hidden rounded-2xl border border-gray-200 dark:border-gray-700">
+                    <img class="h-56 w-full object-cover" src="img/vice-city-drive.jpg" alt="Прибрежная дорога Леониды">
+                    <div class="p-6">
+                        <p class="text-sm font-bold uppercase text-sky-500">Побережье</p>
+                        <h3 class="mt-2 text-2xl font-bold">Леонидские Киз</h3>
+                        <p class="mt-3 leading-relaxed text-gray-600 dark:text-gray-300">
+                            Островная зона с пляжами, причалами, лодочными маршрутами и дорогами вдоль воды.
+                            Тропическая архитектура и открытые виды создают визуально другую атмосферу,
+                            чем плотные кварталы Вайс-Сити.
+                        </p>
+                    </div>
+                </article>
+                <article class="overflow-hidden rounded-2xl border border-gray-200 dark:border-gray-700">
+                    <img class="h-56 w-full object-cover" src="img/vice-city-street.jpg" alt="Улица Леониды">
+                    <div class="p-6">
+                        <p class="text-sm font-bold uppercase text-emerald-500">Природа</p>
+                        <h3 class="mt-2 text-2xl font-bold">Грассриверс</h3>
+                        <p class="mt-3 leading-relaxed text-gray-600 dark:text-gray-300">
+                            Водная и болотистая зона с реками, растительностью и удалёнными маршрутами.
+                            Здесь открытый мир показывает другую скорость и не сводится к городскому движению.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="mt-12">
+            <h2 class="text-3xl font-black">Другие известные точки</h2>
+            <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                <article class="rounded-2xl bg-gray-100 p-5 dark:bg-gray-800">
+                    <p class="text-xs font-bold uppercase text-pink-500">Порт</p>
+                    <h3 class="mt-2 text-xl font-bold">Порт Гелхорн</h3>
+                    <p class="mt-3 text-sm leading-relaxed text-gray-600 dark:text-gray-300">Рабочая портовая зона с мотелями, складами и местами для скрытых операций.</p>
+                </article>
+                <article class="rounded-2xl bg-gray-100 p-5 dark:bg-gray-800">
+                    <p class="text-xs font-bold uppercase text-amber-500">Сельский район</p>
+                    <h3 class="mt-2 text-xl font-bold">Амброзия</h3>
+                    <p class="mt-3 text-sm leading-relaxed text-gray-600 dark:text-gray-300">Менее плотный район с местными общинами и историей за пределами главного города.</p>
+                </article>
+                <article class="rounded-2xl bg-gray-100 p-5 dark:bg-gray-800">
+                    <p class="text-xs font-bold uppercase text-emerald-500">Национальный парк</p>
+                    <h3 class="mt-2 text-xl font-bold">Маунт-Калага</h3>
+                    <p class="mt-3 text-sm leading-relaxed text-gray-600 dark:text-gray-300">Леса, холмы и труднодоступные маршруты для исследования дикой части Леониды.</p>
+                </article>
+                <article class="rounded-2xl bg-gray-100 p-5 dark:bg-gray-800">
+                    <p class="text-xs font-bold uppercase text-violet-500">Окрестности</p>
+                    <h3 class="mt-2 text-xl font-bold">Келли Каунти</h3>
+                    <p class="mt-3 text-sm leading-relaxed text-gray-600 dark:text-gray-300">Регион между городом и менее урбанизированной территорией, связанный с побегом героев.</p>
+                </article>
+                <article class="rounded-2xl bg-gray-100 p-5 dark:bg-gray-800">
+                    <p class="text-xs font-bold uppercase text-sky-500">Жилая зона</p>
+                    <h3 class="mt-2 text-xl font-bold">Ки Ленто</h3>
+                    <p class="mt-3 text-sm leading-relaxed text-gray-600 dark:text-gray-300">Домашний район в пригородной и прибрежной части Леониды.</p>
+                </article>
+                <article class="rounded-2xl bg-gray-100 p-5 dark:bg-gray-800">
+                    <p class="text-xs font-bold uppercase text-orange-500">Официальное название</p>
+                    <h3 class="mt-2 text-xl font-bold">Штат Леонида</h3>
+                    <p class="mt-3 text-sm leading-relaxed text-gray-600 dark:text-gray-300">Флорида-подобный штат и основная область действия Grand Theft Auto VI.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="mt-12 rounded-2xl border border-pink-200 bg-pink-50 p-6 dark:border-pink-900 dark:bg-pink-950/30">
+            <h2 class="text-2xl font-black">Маршрут для знакомства с картой</h2>
+            <ol class="mt-5 space-y-4">
+                <li class="rounded-xl bg-white p-4 dark:bg-gray-900"><strong>1. Вайс-Сити:</strong> начните с самых плотных улиц, пляжей и портов.</li>
+                <li class="rounded-xl bg-white p-4 dark:bg-gray-900"><strong>2. Киз:</strong> продолжите маршрутом вдоль островов и побережья.</li>
+                <li class="rounded-xl bg-white p-4 dark:bg-gray-900"><strong>3. Грассриверс:</strong> откройте воду, болота и удалённые природные районы.</li>
+                <li class="rounded-xl bg-white p-4 dark:bg-gray-900"><strong>4. Маунт-Калага:</strong> завершите знакомство в лесах и холмистой дикой зоне.</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer class="border-t border-gray-200 bg-gray-100 dark:border-gray-800 dark:bg-gray-950">
+        <div class="mx-auto max-w-3xl px-6 py-8">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+                <p class="font-bold text-pink-500">VICE CITY GUIDE</p>
+            </div>
+            <p class="mt-6 border-t border-gray-200 pt-6 text-center text-xs text-gray-500 dark:border-gray-800 dark:text-gray-400">
+                Неофициальный фанатский проект. Grand Theft Auto — торговая марка Rockstar Games.
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
